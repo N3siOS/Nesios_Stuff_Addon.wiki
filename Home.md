@@ -3,4 +3,4 @@
 
 - Project Road map
 
-- Changelog
+- [Changelog](https://github.com/N3siOS/Nesios_Stuff_Addon/wiki/Changelog)
